@@ -23,7 +23,7 @@ button,a.btn{transition:transform .15s ease,background-color .2s ease,color .2s 
 html{scroll-behavior:smooth}section,[id]{scroll-margin-top:84px}
 @keyframes strike{to{background-size:100% 3px}}.strike{background:linear-gradient(#2B44D8,#2B44D8) 0 58%/0% 3px no-repeat}
 @supports (animation-timeline: view()){@keyframes rv{from{opacity:0;transform:translateY(28px)}}.rv{animation:rv linear both;animation-timeline:view();animation-range:entry 0% cover 22%}.strike{animation:strike linear both;animation-timeline:view();animation-range:cover 20% cover 45%}}
-@supports (animation-timeline: view()){@keyframes pxs{from{transform:translateY(-14%) scale(1.25)}to{transform:translateY(14%) scale(1.04)}}.pxs{animation:pxs linear both;animation-timeline:view()}@keyframes rvl{from{clip-path:inset(7% 5% round 32px)}to{clip-path:inset(0 0 round 0)}}.rvl{animation:rvl linear both;animation-timeline:view();animation-range:entry 0% cover 38%}}
+@supports (animation-timeline: view()){@keyframes pxs{from{transform:translateY(-14%) scale(1.25);filter:blur(14px)}50%{filter:blur(0)}to{transform:translateY(14%) scale(1.04);filter:blur(14px)}}.pxs{animation:pxs linear both;animation-timeline:view()}@keyframes rvl{from{clip-path:inset(7% 5% round 32px)}to{clip-path:inset(0 0 round 0)}}.rvl{animation:rvl linear both;animation-timeline:view();animation-range:entry 0% cover 38%}}
 a.btn:hover,.lift:hover{transform:translateY(-3px)}.lift{transition:transform .35s cubic-bezier(.2,.8,.2,1)}
 .prog{transform:scaleX(0)}
 @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}.strike{background-size:100% 3px}}
@@ -99,8 +99,8 @@ a.btn:hover,.lift:hover{transform:translateY(-3px)}.lift{transition:transform .3
 </div>
 </section>
 
-<section id="exemplos" style="background: #161616; color: #EDEDEA; position: relative; overflow: hidden">
-<div class="rvl" aria-hidden="true" style="position: absolute; inset: 0; overflow: hidden">
+<section id="exemplos" style="background: #161616; color: #EDEDEA; position: relative; overflow: clip">
+<div class="rvl" aria-hidden="true" style="position: absolute; inset: 0; overflow: clip">
 <div class="pxs" style="position: absolute; inset: -20% 0">
 <img data-bg="rest" src="img-restaurante.jpg" alt="" loading="eager" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: opacity .9s ease, transform 1.6s ease; opacity: 1; transform: scale(1)">
 <img data-bg="obra" src="img-construcao.jpg" alt="" loading="lazy" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: opacity .9s ease, transform 1.6s ease; opacity: 0; transform: scale(1.06)">
@@ -180,7 +180,7 @@ a.btn:hover,.lift:hover{transform:translateY(-3px)}.lift{transition:transform .3
 </ul>
 </section>
 
-<section id="precos" style="background: linear-gradient(165deg, #EEF1FB 0%, #DCE3F7 100%); color: #161616; border-top: 1.5px solid #161616; border-bottom: 1.5px solid #161616; position: relative; overflow: hidden">
+<section id="precos" style="background: linear-gradient(165deg, #EEF1FB 0%, #DCE3F7 100%); color: #161616; border-top: 1.5px solid #161616; border-bottom: 1.5px solid #161616; position: relative; overflow: clip">
 <div style="position: relative; max-width: 1240px; margin: 0 auto; padding: 104px 32px">
 <div class="rv" style="max-width: 860px">
 <h2 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 700; font-size: clamp(34px, 4vw, 52px); line-height: 1.05; letter-spacing: -0.03em">Uma pergunta antes de tudo: quer poder editar o site sozinho?</h2>
@@ -243,7 +243,7 @@ a.btn:hover,.lift:hover{transform:translateY(-3px)}.lift{transition:transform .3
 </div>
 </section>
 
-<section style="position: relative; overflow: hidden; color: #EDEDEA; background: #161616">
+<section style="position: relative; overflow: clip; color: #EDEDEA; background: #161616">
 <div class="rv" style="position: relative; max-width: 1240px; margin: 0 auto; padding: 112px 32px; display: flex; flex-wrap: wrap; gap: 24px 64px; align-items: center">
 <h2 style="margin: 0; flex: 1 1 360px; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 700; font-size: clamp(32px, 3.8vw, 52px); line-height: 1.05; letter-spacing: -0.03em">15 dias úteis, ou devolvo o sinal.</h2>
 <p style="margin: 0; flex: 1 1 440px; font-size: 20px; max-width: 520px">Conta a partir do dia em que tenho os textos e as fotos. Que, entre nós, é sempre a parte que mais atrasa.</p>
@@ -276,7 +276,7 @@ a.btn:hover,.lift:hover{transform:translateY(-3px)}.lift{transition:transform .3
 </div>
 </section>
 
-<section id="demo" style="background: #161616; color: #EDEDEA; position: relative; overflow: hidden">
+<section id="demo" style="background: #161616; color: #EDEDEA; position: relative; overflow: clip">
 <div style="position: relative; max-width: 1240px; margin: 0 auto; padding: 128px 32px; display: flex; flex-wrap: wrap; gap: 48px 80px">
 <div class="rv" style="flex: 1 1 400px; min-width: 0">
 <h2 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 700; font-size: clamp(38px, 4.6vw, 60px); line-height: 1.02; letter-spacing: -0.035em">Veja o seu site antes de decidir.</h2>
